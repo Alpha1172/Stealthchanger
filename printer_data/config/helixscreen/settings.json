@@ -1,6 +1,6 @@
 {
   "active_printer_id": "default",
-  "config_version": 23,
+  "config_version": 35,
   "dark_mode": true,
   "display": {
     "bed_mesh_render_mode": 0,
@@ -10,7 +10,7 @@
     "gcode_render_mode": 0,
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
-    "screensaver_type": 2,
+    "screensaver_type": "starfield",
     "sleep_sec": 600,
     "theme": "tokyonight"
   },
@@ -43,8 +43,8 @@
     "entries": [
       {
         "phases": {
-          "2": 11,
-          "5": 140
+          "HOMING": 11,
+          "QGL": 140
         },
         "temp_bucket": 1,
         "timestamp": 1790769251,
@@ -53,8 +53,8 @@
       },
       {
         "phases": {
-          "2": 11,
-          "5": 168
+          "HOMING": 11,
+          "QGL": 168
         },
         "temp_bucket": 1,
         "timestamp": 1790808786,
@@ -63,8 +63,8 @@
       },
       {
         "phases": {
-          "2": 11,
-          "5": 118
+          "HOMING": 11,
+          "QGL": 118
         },
         "temp_bucket": 1,
         "timestamp": 1790814741,
@@ -73,8 +73,8 @@
       },
       {
         "phases": {
-          "2": 11,
-          "5": 194
+          "HOMING": 11,
+          "QGL": 194
         },
         "temp_bucket": 1,
         "timestamp": 1790865008,
@@ -83,8 +83,8 @@
       },
       {
         "phases": {
-          "2": 11,
-          "5": 143
+          "HOMING": 11,
+          "QGL": 143
         },
         "temp_bucket": 1,
         "timestamp": 1790878694,
@@ -93,8 +93,8 @@
       },
       {
         "phases": {
-          "2": 11,
-          "5": 143
+          "HOMING": 11,
+          "QGL": 143
         },
         "temp_bucket": 1,
         "timestamp": 1790905317,
@@ -103,8 +103,8 @@
       },
       {
         "phases": {
-          "2": 9,
-          "5": 116
+          "HOMING": 9,
+          "QGL": 116
         },
         "temp_bucket": 2,
         "timestamp": 1790779561,
@@ -113,8 +113,8 @@
       },
       {
         "phases": {
-          "2": 9,
-          "5": 141
+          "HOMING": 9,
+          "QGL": 141
         },
         "temp_bucket": 2,
         "timestamp": 1790784313,
@@ -123,8 +123,8 @@
       },
       {
         "phases": {
-          "2": 9,
-          "5": 141
+          "HOMING": 9,
+          "QGL": 141
         },
         "temp_bucket": 2,
         "timestamp": 1790789087,
@@ -133,8 +133,8 @@
       },
       {
         "phases": {
-          "2": 9,
-          "5": 116
+          "HOMING": 9,
+          "QGL": 116
         },
         "temp_bucket": 2,
         "timestamp": 1790793930,
@@ -143,8 +143,8 @@
       },
       {
         "phases": {
-          "2": 9,
-          "5": 141
+          "HOMING": 9,
+          "QGL": 141
         },
         "temp_bucket": 2,
         "timestamp": 1790798849,
@@ -153,8 +153,8 @@
       },
       {
         "phases": {
-          "2": 11,
-          "5": 142
+          "HOMING": 11,
+          "QGL": 142
         },
         "temp_bucket": 2,
         "timestamp": 1790820389,
@@ -163,8 +163,8 @@
       },
       {
         "phases": {
-          "2": 9,
-          "5": 138
+          "HOMING": 9,
+          "QGL": 138
         },
         "temp_bucket": 2,
         "timestamp": 1790883451,
@@ -173,8 +173,8 @@
       },
       {
         "phases": {
-          "5": 53,
-          "7": 36
+          "BED_MESH": 36,
+          "QGL": 53
         },
         "temp_bucket": 2,
         "timestamp": 1794969030,
@@ -183,9 +183,9 @@
       },
       {
         "phases": {
-          "2": 138,
-          "5": 54,
-          "7": 55
+          "BED_MESH": 55,
+          "HOMING": 138,
+          "QGL": 54
         },
         "temp_bucket": 2,
         "timestamp": 1794969959,
@@ -231,7 +231,7 @@
         "part": "fan_generic T0_partfan"
       },
       "filament": {
-        "external_spool": {
+        "legacy_external_spool": {
           "assigned": true,
           "bed_temp": 60,
           "brand": "cookieCad",
@@ -381,6 +381,8 @@
       "moonraker_port": 7125,
       "panel_widgets": {
         "home": {
+          "layout_units": "cells_v21",
+          "legacy_rows": 5,
           "main_page_index": 0,
           "next_page_id": 1,
           "pages": [
@@ -414,7 +416,6 @@
                 {
                   "col": -1,
                   "colspan": 1,
-                  "enabled": false,
                   "id": "shutdown",
                   "row": -1,
                   "rowspan": 1
@@ -422,7 +423,6 @@
                 {
                   "col": -1,
                   "colspan": 1,
-                  "enabled": false,
                   "id": "lock",
                   "row": -1,
                   "rowspan": 1
@@ -434,7 +434,6 @@
                     "device": "__all__",
                     "icon": "power_cycle"
                   },
-                  "enabled": false,
                   "id": "power_device:1",
                   "row": -1,
                   "rowspan": 1
@@ -442,7 +441,6 @@
                 {
                   "col": -1,
                   "colspan": 1,
-                  "enabled": false,
                   "id": "network",
                   "row": -1,
                   "rowspan": 1
@@ -474,7 +472,6 @@
                 {
                   "col": -1,
                   "colspan": 1,
-                  "enabled": false,
                   "id": "led_controls",
                   "row": -1,
                   "rowspan": 1
@@ -498,7 +495,6 @@
                 {
                   "col": -1,
                   "colspan": 1,
-                  "enabled": false,
                   "id": "bed_temperature",
                   "row": -1,
                   "rowspan": 1
@@ -506,7 +502,6 @@
                 {
                   "col": -1,
                   "colspan": 3,
-                  "enabled": false,
                   "id": "preheat",
                   "row": -1,
                   "rowspan": 1
@@ -514,7 +509,6 @@
                 {
                   "col": -1,
                   "colspan": 1,
-                  "enabled": false,
                   "id": "temp_stack",
                   "row": -1,
                   "rowspan": 1
@@ -530,7 +524,6 @@
                 {
                   "col": -1,
                   "colspan": 1,
-                  "enabled": false,
                   "id": "humidity",
                   "row": -1,
                   "rowspan": 1
@@ -538,7 +531,6 @@
                 {
                   "col": -1,
                   "colspan": 1,
-                  "enabled": false,
                   "id": "width_sensor",
                   "row": -1,
                   "rowspan": 1
@@ -546,7 +538,6 @@
                 {
                   "col": -1,
                   "colspan": 1,
-                  "enabled": false,
                   "id": "thermistor",
                   "row": -1,
                   "rowspan": 1
@@ -554,7 +545,6 @@
                 {
                   "col": -1,
                   "colspan": 1,
-                  "enabled": false,
                   "id": "favorite_macro:1",
                   "row": -1,
                   "rowspan": 1
@@ -562,7 +552,6 @@
                 {
                   "col": -1,
                   "colspan": 1,
-                  "enabled": false,
                   "id": "favorite_macro:2",
                   "row": -1,
                   "rowspan": 1
@@ -570,7 +559,6 @@
                 {
                   "col": -1,
                   "colspan": 1,
-                  "enabled": false,
                   "id": "favorite_macro:3",
                   "row": -1,
                   "rowspan": 1
@@ -578,7 +566,6 @@
                 {
                   "col": -1,
                   "colspan": 1,
-                  "enabled": false,
                   "id": "favorite_macro:4",
                   "row": -1,
                   "rowspan": 1
@@ -586,7 +573,6 @@
                 {
                   "col": -1,
                   "colspan": 1,
-                  "enabled": false,
                   "id": "favorite_macro:5",
                   "row": -1,
                   "rowspan": 1
@@ -594,7 +580,6 @@
                 {
                   "col": -1,
                   "colspan": 2,
-                  "enabled": false,
                   "id": "clock",
                   "row": -1,
                   "rowspan": 1
@@ -602,7 +587,6 @@
                 {
                   "col": -1,
                   "colspan": 2,
-                  "enabled": false,
                   "id": "job_queue",
                   "row": -1,
                   "rowspan": 2
@@ -618,7 +602,6 @@
                 {
                   "col": -1,
                   "colspan": 2,
-                  "enabled": false,
                   "id": "print_stats",
                   "row": -1,
                   "rowspan": 2
@@ -626,7 +609,6 @@
                 {
                   "col": -1,
                   "colspan": 1,
-                  "enabled": false,
                   "id": "gcode_console",
                   "row": -1,
                   "rowspan": 1
@@ -634,7 +616,6 @@
                 {
                   "col": -1,
                   "colspan": 1,
-                  "enabled": false,
                   "id": "macros",
                   "row": -1,
                   "rowspan": 1
@@ -642,7 +623,6 @@
                 {
                   "col": -1,
                   "colspan": 2,
-                  "enabled": false,
                   "id": "camera",
                   "row": -1,
                   "rowspan": 2
@@ -658,7 +638,6 @@
                 {
                   "col": -1,
                   "colspan": 1,
-                  "enabled": false,
                   "id": "tool_switcher",
                   "row": -1,
                   "rowspan": 1
@@ -666,7 +645,6 @@
                 {
                   "col": -1,
                   "colspan": 1,
-                  "enabled": false,
                   "id": "nozzle_temps",
                   "row": -1,
                   "rowspan": 2
@@ -674,7 +652,6 @@
                 {
                   "col": -1,
                   "colspan": 1,
-                  "enabled": false,
                   "id": "active_spool",
                   "row": -1,
                   "rowspan": 1
@@ -682,7 +659,6 @@
                 {
                   "col": -1,
                   "colspan": 1,
-                  "enabled": false,
                   "id": "power_device",
                   "row": -1,
                   "rowspan": 1
@@ -690,7 +666,6 @@
                 {
                   "col": -1,
                   "colspan": 1,
-                  "enabled": false,
                   "id": "fan",
                   "row": -1,
                   "rowspan": 1
@@ -698,7 +673,6 @@
                 {
                   "col": -1,
                   "colspan": 2,
-                  "enabled": false,
                   "id": "temp_graph",
                   "row": -1,
                   "rowspan": 2
@@ -706,7 +680,6 @@
                 {
                   "col": -1,
                   "colspan": 1,
-                  "enabled": false,
                   "id": "favorite_macro",
                   "row": -1,
                   "rowspan": 1
@@ -714,7 +687,6 @@
                 {
                   "col": -1,
                   "colspan": 1,
-                  "enabled": false,
                   "id": "motion",
                   "row": -1,
                   "rowspan": 1
@@ -766,13 +738,7 @@
     "completed": true,
     "last_seen_version": 1
   },
-  "ui": {
-    "cached_grid": {
-      "home": {
-        "rows": 5
-      }
-    }
-  },
+  "ui": {},
   "update": {
     "dismissed_version": "1.0.6"
   },
