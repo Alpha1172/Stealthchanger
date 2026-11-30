@@ -218,7 +218,7 @@
         "toolhead_style": 3
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"rr2bracketsm (1)_0.3mm_PETG_Generic ToolChanger Printer_2h6m.gcode\",\"job_id\":\"0000AC\",\"object_height\":5.9,\"start_time\":1795990018.4658341}",
+        "last_occupied": "{\"filename\":\"rr2bracketsm (1)_0.3mm_PETG_Generic ToolChanger Printer_2h6m.gcode\",\"job_id\":\"0000AD\",\"object_height\":5.9,\"start_time\":1795998119.8095436}",
         "outlines": "{\"filename\":\"rr2bracketsm (1)_0.3mm_PETG_Generic ToolChanger Printer_2h6m.gcode\",\"objects\":[[[45.0,25.0],[255.0,25.0],[255.0,275.0],[45.0,275.0]]]}"
       },
       "default_macros": {
@@ -350,7 +350,7 @@
             "temperature_fan electronics_fan1",
             "temperature_fan electronics_fan2"
           ],
-          "timestamp": "2026-11-29T21:54:43Z"
+          "timestamp": "2026-11-30T01:01:05Z"
         },
         "optional": []
       },
@@ -395,20 +395,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 5.410833333334085
+            "used_h": 5.498888888889654
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 5.410833333334085
+            "used_h": 5.498888888889654
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 5.410833333334085
+            "used_h": 5.498888888889654
           }
         },
-        "total_h": 5.410833333334085
+        "total_h": 5.498888888889654
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
