@@ -55,16 +55,6 @@
       {
         "phases": {
           "HOMING": 11,
-          "QGL": 118
-        },
-        "temp_bucket": 1,
-        "timestamp": 1790814741,
-        "total": 279,
-        "window": 1
-      },
-      {
-        "phases": {
-          "HOMING": 11,
           "QGL": 194
         },
         "temp_bucket": 1,
@@ -212,6 +202,18 @@
         "timestamp": 1796003785,
         "total": 329,
         "window": 1
+      },
+      {
+        "heating": 244,
+        "phases": {
+          "BED_MESH": 23,
+          "HOMING": 13,
+          "QGL": 105
+        },
+        "temp_bucket": 1,
+        "timestamp": 1796043112,
+        "total": 346,
+        "window": 1
       }
     ]
   },
@@ -221,7 +223,7 @@
         "toolhead_style": 3
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"rr2bracketsm (1)_0.3mm_PETG_Generic ToolChanger Printer_2h6m.gcode\",\"job_id\":\"0000AE\",\"object_height\":5.9,\"start_time\":1796003455.6747782}",
+        "last_occupied": "{\"filename\":\"rr2bracketsm (1)_0.3mm_PETG_Generic ToolChanger Printer_2h6m.gcode\",\"job_id\":\"0000AF\",\"object_height\":5.9,\"start_time\":1796042765.8700056}",
         "outlines": "{\"filename\":\"rr2bracketsm (1)_0.3mm_PETG_Generic ToolChanger Printer_2h6m.gcode\",\"objects\":[[[45.0,25.0],[255.0,25.0],[255.0,275.0],[45.0,275.0]]]}"
       },
       "default_macros": {
@@ -398,20 +400,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 7.680277777778884
+            "used_h": 9.861666666662162
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 7.680277777778884
+            "used_h": 9.861666666662162
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 7.680277777778884
+            "used_h": 9.861666666662162
           }
         },
-        "total_h": 7.680277777778884
+        "total_h": 9.861666666662162
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -560,10 +562,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.18661260604858398
+        "heat_rate": 0.1989629715681076
       },
       "heater_bed": {
-        "heat_rate": 5.671764850616455
+        "heat_rate": 3.4276254177093506
       }
     }
   },
