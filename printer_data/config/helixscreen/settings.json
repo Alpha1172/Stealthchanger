@@ -85,16 +85,6 @@
       {
         "phases": {
           "HOMING": 9,
-          "QGL": 116
-        },
-        "temp_bucket": 2,
-        "timestamp": 1790793930,
-        "total": 188,
-        "window": 1
-      },
-      {
-        "phases": {
-          "HOMING": 9,
           "QGL": 141
         },
         "temp_bucket": 2,
@@ -214,6 +204,19 @@
         "timestamp": 1796043112,
         "total": 346,
         "window": 1
+      },
+      {
+        "heating": 3,
+        "phases": {
+          "BED_MESH": 6,
+          "HOMING": 12,
+          "QGL": 54
+        },
+        "skipped": [],
+        "temp_bucket": 2,
+        "timestamp": 1796442805,
+        "total": 92,
+        "window": 1
       }
     ]
   },
@@ -223,7 +226,7 @@
         "toolhead_style": 3
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"rr2bracketsm (1)_0.3mm_PETG_Generic ToolChanger Printer_2h6m.gcode\",\"job_id\":\"0000AF\",\"object_height\":5.9,\"start_time\":1796042765.8700056}",
+        "last_occupied": "{\"filename\":\"- PETG - 53s.gcode\",\"job_id\":\"0000B0\",\"object_height\":0.3,\"start_time\":1796442713.306115}",
         "outlines": "{\"filename\":\"rr2bracketsm (1)_0.3mm_PETG_Generic ToolChanger Printer_2h6m.gcode\",\"objects\":[[[45.0,25.0],[255.0,25.0],[255.0,275.0],[45.0,275.0]]]}"
       },
       "default_macros": {
@@ -355,7 +358,7 @@
             "temperature_fan electronics_fan1",
             "temperature_fan electronics_fan2"
           ],
-          "timestamp": "2026-12-05T03:37:19Z"
+          "timestamp": "2026-12-05T03:53:41Z"
         },
         "optional": []
       },
@@ -400,20 +403,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 9.861666666662162
+            "used_h": 9.863333333328823
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 9.861666666662162
+            "used_h": 9.863333333328823
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 9.861666666662162
+            "used_h": 9.863333333328823
           }
         },
-        "total_h": 9.861666666662162
+        "total_h": 9.863333333328823
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -562,7 +565,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.1989629715681076
+        "heat_rate": 0.191043883562088
       },
       "heater_bed": {
         "heat_rate": 3.4276254177093506
